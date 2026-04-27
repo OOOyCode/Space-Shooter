@@ -17,7 +17,6 @@ class Button:
 
         pygame.draw.rect(surface, color, self.rect, border_radius=8)
 
-        # texte
         text_surf = self.font.render(self.text, True, (255, 255, 255))
         text_rect = text_surf.get_rect(center=self.rect.center)
         surface.blit(text_surf, text_rect)
