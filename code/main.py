@@ -46,7 +46,6 @@ def draw_effect_hud(screen, player):
     if player.active_effect:
         font = pygame.font.Font(None, 40)
 
-        # fade out after 2 seconds
         if pygame.time.get_ticks() - player.effect_end_time > 5000:
             player.active_effect = None
             return
